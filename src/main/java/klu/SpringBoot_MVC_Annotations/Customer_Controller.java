@@ -9,7 +9,7 @@ public class Customer_Controller {
 	@GetMapping("/customer")
 	public Customer getcustomer() {
 		 
-		Customer c = new Customer("sathvik","vij");
+		Customer c = new Customer("vipul","kumar");
 		return c;
 	}
 }
